@@ -1,0 +1,928 @@
+[
+  {
+    "id": "pm-kisan",
+    "name": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+    "category": "income-support",
+    "description": "Central government scheme providing direct income support of ₹6,000 per year, paid in three installments of ₹2,000, to landholding farmer families to help meet agricultural and household expenses.",
+    "eligibilityCriteria": [
+      "Farmer family (self, spouse, minor children) owns cultivable land as per state land records",
+      "Land must be registered in the farmer's name in state/revenue records",
+      "Excludes institutional landholders, serving/retired government employees above Class IV, income-tax payers, and professionals (doctors, engineers, lawyers, CAs)",
+      "Small and marginal farmers owning up to 2 hectares are the primary target group"
+    ],
+    "requiredDocuments": [
+      "Aadhaar card (linked to bank account / NPCI-seeded)",
+      "Land ownership records (state revenue/land records)",
+      "Bank account passbook",
+      "Farmer registration / Farmer ID where applicable"
+    ],
+    "tags": [
+      "income support",
+      "small farmer",
+      "marginal farmer",
+      "land ownership",
+      "cash transfer"
+    ],
+    "applicability": [
+      "any crop including wheat rice cotton sugarcane maize pulses oilseeds vegetables",
+      "rainfed or irrigated land",
+      "small and marginal holding under 2 acres and larger holdings",
+      "all states and districts across India",
+      "low annual income households needing income support"
+    ],
+    "freshness": {
+      "sourceUrl": null,
+      "lastVerified": null,
+      "benefitAmount": {
+        "summary": "₹6,000 per year, paid in three installments of ₹2,000",
+        "figures": {
+          "perYearInr": 6000,
+          "installments": 3,
+          "perInstallmentInr": 2000
+        },
+        "origin": "This app's own scheme notes; not yet checked against the official source."
+      },
+      "todo": [
+        "Add the official source URL (sourceUrl).",
+        "After checking this scheme against that source, record the date (lastVerified, YYYY-MM-DD).",
+        "Check the benefit amount and installment schedule (our notes: ₹6,000 a year in three installments of ₹2,000).",
+        "Check the exclusion list (institutional landholders, government employees above Class IV, income-tax payers, registered professionals).",
+        "Check the '2 hectares = primary target group' wording and the documents list (Farmer ID 'where applicable')."
+      ]
+    }
+  },
+  {
+    "id": "kcc",
+    "name": "Kisan Credit Card (KCC)",
+    "category": "credit",
+    "description": "Government-backed credit facility giving farmers short-term loans at subsidised interest rates for crop production, post-harvest expenses, and allied activities like animal husbandry and fisheries, without requiring collateral up to a threshold.",
+    "eligibilityCriteria": [
+      "Farmers who own or cultivate agricultural land (owner-cultivators, tenant farmers, sharecroppers)",
+      "PM-KISAN beneficiaries are eligible to apply through the PM-KISAN portal or bank branch",
+      "Loans up to a set limit (commonly cited around ₹3 lakh) available without collateral",
+      "Repayment flexibility aligned with crop cycles"
+    ],
+    "requiredDocuments": [
+      "Aadhaar card and PAN (or Form 60)",
+      "Land ownership or cultivation records",
+      "Passport-size photograph",
+      "Bank account details"
+    ],
+    "tags": [
+      "credit",
+      "short-term loan",
+      "crop loan",
+      "collateral-free",
+      "animal husbandry",
+      "fisheries"
+    ],
+    "applicability": [
+      "short term crop loan for seeds fertiliser pesticide and sowing costs",
+      "working capital for any crop wheat rice cotton sugarcane maize pulses",
+      "irrigated canal tubewell drip sprinkler or rainfed land",
+      "small marginal and medium holdings",
+      "purpose cultivation inputs animal husbandry fisheries"
+    ],
+    "freshness": {
+      "sourceUrl": null,
+      "lastVerified": null,
+      "benefitAmount": {
+        "summary": "Short-term crop loans; collateral-free up to a limit commonly cited as around ₹3 lakh",
+        "figures": {
+          "collateralFreeLimitInr": 300000,
+          "approximate": true
+        },
+        "origin": "This app's own scheme notes; not yet checked against the official source."
+      },
+      "todo": [
+        "Add the official source URL (sourceUrl).",
+        "After checking this scheme against that source, record the date (lastVerified, YYYY-MM-DD).",
+        "Check the collateral-free limit (our notes say 'commonly cited around ₹3 lakh', which is not an official figure).",
+        "Check that PM-KISAN beneficiaries can apply through the PM-KISAN portal or a bank branch, as our notes say.",
+        "Check the documents list (Aadhaar, PAN or Form 60, land or cultivation records)."
+      ]
+    }
+  },
+  {
+    "id": "pmfby",
+    "name": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+    "category": "insurance",
+    "description": "Crop insurance scheme protecting farmers against crop loss/damage from natural calamities, pests, and diseases, with low, subsidised premium rates and the balance premium paid by the government.",
+    "eligibilityCriteria": [
+      "Farmers (owner or tenant) growing notified crops in notified areas",
+      "Compulsory for farmers who have availed a Kisan Credit Card or crop loan for notified crops; voluntary for others",
+      "Applicable to food crops, oilseeds, and annual commercial/horticultural crops as notified per season"
+    ],
+    "requiredDocuments": [
+      "Aadhaar card",
+      "Land ownership/tenancy documents",
+      "Bank account details",
+      "Sowing certificate (for loanee/non-loanee farmers as applicable)"
+    ],
+    "tags": [
+      "crop insurance",
+      "natural calamity",
+      "pest damage",
+      "premium subsidy"
+    ],
+    "applicability": [
+      "protection when crop is damaged by drought flood heavy rain hailstorm pest",
+      "rainfed and irrigated land alike",
+      "any notified crop wheat rice cotton sugarcane maize oilseeds pulses",
+      "purpose crop insurance premium and risk cover",
+      "all states and districts"
+    ],
+    "freshness": {
+      "sourceUrl": null,
+      "lastVerified": null,
+      "benefitAmount": {
+        "summary": "Crop insurance at subsidised premium rates, balance paid by the government (no rates in our notes)",
+        "figures": null,
+        "origin": "This app's own scheme notes; not yet checked against the official source."
+      },
+      "todo": [
+        "Add the official source URL (sourceUrl).",
+        "After checking this scheme against that source, record the date (lastVerified, YYYY-MM-DD).",
+        "Add the actual premium rates farmers pay by season and crop type (our notes give none).",
+        "Check whether enrolment is still compulsory for farmers with a Kisan Credit Card or crop loan, as our notes say.",
+        "Check which crop types are covered (food crops, oilseeds, annual commercial/horticultural) and who may enrol (owner or tenant)."
+      ]
+    }
+  },
+  {
+    "id": "aif",
+    "name": "Agriculture Infrastructure Fund (AIF)",
+    "category": "credit",
+    "description": "Medium-to-long-term debt financing facility for investment in post-harvest management infrastructure and community farming assets, such as warehouses, cold storage, and processing units, with interest subvention and credit guarantee support.",
+    "eligibilityCriteria": [
+      "Farmers, FPOs (Farmer Producer Organisations), agri-entrepreneurs, cooperatives, and startups engaged in agri-infrastructure projects",
+      "Project must relate to post-harvest management or community farming assets",
+      "Interest subvention of up to 3% on loans up to a specified cap, subject to conditions"
+    ],
+    "requiredDocuments": [
+      "Detailed project report / business plan",
+      "Land or lease documents for the infrastructure site",
+      "Entity registration documents (for FPOs/cooperatives/companies)",
+      "Bank account and KYC documents"
+    ],
+    "tags": [
+      "infrastructure",
+      "warehouse",
+      "cold storage",
+      "FPO",
+      "post-harvest",
+      "interest subvention"
+    ],
+    "applicability": [
+      "purpose warehouse cold storage godown grading sorting packhouse processing unit",
+      "post harvest infrastructure on farm or at village level",
+      "larger holdings farmer groups FPOs cooperatives and entrepreneurs",
+      "medium to high value capital investment loan"
+    ],
+    "freshness": {
+      "sourceUrl": null,
+      "lastVerified": null,
+      "benefitAmount": {
+        "summary": "Medium-to-long-term loans for post-harvest infrastructure, with interest subvention of up to 3% on loans up to a specified cap (the cap is not in our notes)",
+        "figures": {
+          "interestSubventionUpToPercent": 3,
+          "loanCapInr": null
+        },
+        "origin": "This app's own scheme notes; not yet checked against the official source."
+      },
+      "todo": [
+        "Add the official source URL (sourceUrl).",
+        "After checking this scheme against that source, record the date (lastVerified, YYYY-MM-DD).",
+        "Add the loan cap that the 3% interest subvention applies to (our notes say only 'a specified cap').",
+        "Check the 3% figure and the conditions attached to it.",
+        "Check who is eligible (farmers, FPOs, agri-entrepreneurs, cooperatives, startups) and which projects qualify."
+      ]
+    }
+  },
+  {
+    "id": "interest-subvention",
+    "name": "Modified Interest Subvention Scheme (MISS)",
+    "category": "credit",
+    "description": "Interest subsidy scheme that reduces the effective interest rate on short-term crop loans (up to a specified limit) for farmers who repay promptly, making working-capital credit cheaper.",
+    "eligibilityCriteria": [
+      "Farmers availing short-term crop loans through KCC or similar institutional credit up to the notified limit",
+      "Prompt/timely repayment required to receive the additional prompt repayment incentive",
+      "Available through public sector banks, cooperative banks, and regional rural banks"
+    ],
+    "requiredDocuments": [
+      "KCC or crop loan sanction documents",
+      "Bank account details",
+      "Land/cultivation records"
+    ],
+    "tags": [
+      "interest subsidy",
+      "crop loan",
+      "working capital",
+      "prompt repayment"
+    ],
+    "applicability": [
+      "purpose crop loan working capital at reduced interest",
+      "short term credit for cultivation inputs",
+      "any crop and any state",
+      "small and marginal holdings repaying on time"
+    ],
+    "freshness": {
+      "sourceUrl": null,
+      "lastVerified": null,
+      "benefitAmount": {
+        "summary": "Interest subsidy on short-term crop loans up to a specified limit, with an extra incentive for prompt repayment (no limit or rates in our notes)",
+        "figures": null,
+        "origin": "This app's own scheme notes; not yet checked against the official source."
+      },
+      "todo": [
+        "Add the official source URL (sourceUrl).",
+        "After checking this scheme against that source, record the date (lastVerified, YYYY-MM-DD).",
+        "Add the loan limit, the interest rate and the amount of the prompt-repayment incentive (our notes give none).",
+        "Check which lenders participate (public sector, cooperative and regional rural banks, as our notes say)."
+      ]
+    }
+  },
+  {
+    "id": "soil-health-card",
+    "name": "Soil Health Card Scheme",
+    "category": "advisory",
+    "description": "Provides farmers with soil nutrient status reports and crop-wise recommendations on fertilizer dosage and soil amendments to improve productivity and reduce input costs.",
+    "eligibilityCriteria": [
+      "All landholding farmers are eligible; land is tested at the village/panchayat level on a rotational cycle",
+      "No income or land-size restriction"
+    ],
+    "requiredDocuments": [
+      "Land record / plot details",
+      "Farmer identification (Aadhaar where applicable)"
+    ],
+    "tags": [
+      "soil testing",
+      "fertilizer advisory",
+      "input cost reduction"
+    ],
+    "applicability": [
+      "purpose soil testing and fertiliser dosage advice",
+      "nutrient status of black red alluvial clay loam sandy laterite soil",
+      "reducing input cost on any crop",
+      "free advisory for all landholding sizes"
+    ],
+    "freshness": {
+      "sourceUrl": null,
+      "lastVerified": null,
+      "benefitAmount": {
+        "summary": "Soil nutrient report and fertiliser recommendations for each landholding farmer, free advisory (no cost or cycle length in our notes)",
+        "figures": null,
+        "origin": "This app's own scheme notes; not yet checked against the official source."
+      },
+      "todo": [
+        "Add the official source URL (sourceUrl).",
+        "After checking this scheme against that source, record the date (lastVerified, YYYY-MM-DD).",
+        "Check that the card is free of charge, and how often a plot is re-tested (our notes say 'a rotational cycle').",
+        "Check the 'no income or land-size restriction' statement."
+      ]
+    }
+  },
+  {
+    "id": "pm-kisan-maandhan",
+    "name": "Pradhan Mantri Kisan Maandhan Yojana (PM-KMY)",
+    "category": "pension",
+    "description": "Voluntary, contributory pension scheme for small and marginal farmers, providing a monthly pension after the age of 60 in exchange for monthly contributions during working years, matched by the government.",
+    "eligibilityCriteria": [
+      "Small and marginal farmers aged 18-40 with up to 2 hectares of cultivable land",
+      "Not covered under other statutory social security schemes or income-tax payer status",
+      "Monthly contribution required until age 60, based on entry age"
+    ],
+    "requiredDocuments": [
+      "Aadhaar card",
+      "Land ownership records showing landholding size",
+      "Bank account/passbook",
+      "Age proof"
+    ],
+    "tags": [
+      "pension",
+      "retirement",
+      "small farmer",
+      "social security"
+    ],
+    "applicability": [
+      "purpose old age pension and retirement security",
+      "small and marginal holding up to 2 acres",
+      "farmers aged 18 to 40 enrolling for monthly pension after 60",
+      "low annual income households"
+    ],
+    "freshness": {
+      "sourceUrl": null,
+      "lastVerified": null,
+      "benefitAmount": {
+        "summary": "Voluntary contributory pension for small and marginal farmers, paid monthly after age 60; entry at age 18-40 with up to 2 hectares (no contribution or pension amounts in our notes)",
+        "figures": {
+          "entryAgeMin": 18,
+          "entryAgeMax": 40,
+          "maxHectares": 2
+        },
+        "origin": "This app's own scheme notes; not yet checked against the official source."
+      },
+      "todo": [
+        "Add the official source URL (sourceUrl).",
+        "After checking this scheme against that source, record the date (lastVerified, YYYY-MM-DD).",
+        "Add the monthly contribution by entry age and the monthly pension amount (our notes give neither).",
+        "Check the entry age range (18-40) and the 2-hectare limit.",
+        "Check the exclusions (other statutory social security schemes, income-tax payers)."
+      ]
+    }
+  },
+  {
+    "id": "pmksy",
+    "name": "Pradhan Mantri Krishi Sinchayee Yojana: Per Drop More Crop (PMKSY-PDMC)",
+    "category": "irrigation",
+    "description": "Financial assistance for micro-irrigation, meaning drip and sprinkler systems, so that farmers use water more efficiently on the farm. The micro-irrigation component is now run as part of PM-RKVY, and states may add their own top-up support.",
+    "eligibilityCriteria": [
+      "Farmers who cultivate land and install drip or sprinkler irrigation",
+      "Support is a subsidy on the cost of the system; small and marginal farmers get a higher share than other farmers",
+      "Rates, limits and the application process are set by each state's agriculture or horticulture department"
+    ],
+    "requiredDocuments": [
+      "Aadhaar card",
+      "Land ownership or cultivation records",
+      "Bank account details",
+      "Quotation from an approved system supplier"
+    ],
+    "tags": [
+      "irrigation",
+      "drip irrigation",
+      "sprinkler",
+      "micro-irrigation",
+      "water saving",
+      "subsidy"
+    ],
+    "applicability": [
+      "purpose drip irrigation sprinkler micro irrigation water saving",
+      "irrigated or rainfed land with better water use",
+      "orchard vegetable sugarcane cotton and other row crops",
+      "small marginal and medium holdings"
+    ],
+    "freshness": {
+      "sourceUrl": null,
+      "lastVerified": null,
+      "benefitAmount": {
+        "summary": "Subsidy on the cost of drip and sprinkler systems; the rate depends on farmer category and state (not recorded in our notes)",
+        "figures": null,
+        "origin": "This app's own scheme notes; not yet checked against the official source."
+      },
+      "todo": [
+        "Add the official source URL (sourceUrl).",
+        "After checking this scheme against that source, record the date (lastVerified, YYYY-MM-DD).",
+        "Check where this component is run today (PMKSY or PM-RKVY) and use the current official name.",
+        "Check the subsidy rates by farmer category, the per-farmer limit, and any state top-ups.",
+        "Check the documents list and whether an approved supplier is required."
+      ]
+    }
+  },
+  {
+    "id": "pm-kusum",
+    "name": "PM-KUSUM (Pradhan Mantri Kisan Urja Suraksha evam Utthaan Mahabhiyan)",
+    "category": "energy",
+    "description": "Scheme to give farmers solar energy for irrigation: stand-alone solar pumps, solar-ising existing grid-connected pumps, and small solar power plants on farm land that can sell power to the grid.",
+    "eligibilityCriteria": [
+      "Farmers with agricultural land who use an irrigation pump or can generate solar power on their land",
+      "Support is a subsidy on the cost, with the rest met by the farmer or through a loan",
+      "Allocation and the application process run through the state nodal agency or the electricity distribution company"
+    ],
+    "requiredDocuments": [
+      "Aadhaar card",
+      "Land ownership or lease records",
+      "Bank account details",
+      "Existing pump or electricity connection details, where relevant"
+    ],
+    "tags": [
+      "solar pump",
+      "irrigation",
+      "renewable energy",
+      "diesel replacement",
+      "subsidy"
+    ],
+    "applicability": [
+      "purpose solar pump irrigation pump set replacing diesel pump",
+      "tubewell or borewell irrigated land",
+      "farmers selling solar power from their land",
+      "small marginal and medium holdings"
+    ],
+    "freshness": {
+      "sourceUrl": null,
+      "lastVerified": null,
+      "benefitAmount": {
+        "summary": "Subsidy on solar pumps and solar power plants for farmers; the share depends on the component and state (not recorded in our notes)",
+        "figures": null,
+        "origin": "This app's own scheme notes; not yet checked against the official source."
+      },
+      "todo": [
+        "Add the official source URL (sourceUrl).",
+        "After checking this scheme against that source, record the date (lastVerified, YYYY-MM-DD).",
+        "Check the three components (A, B and C) and which one suits an individual farmer.",
+        "Check the subsidy shares and the pump-size limits.",
+        "Check the application route in each state (nodal agency or distribution company)."
+      ]
+    }
+  },
+  {
+    "id": "smam",
+    "name": "Sub-Mission on Agricultural Mechanization (SMAM)",
+    "category": "machinery",
+    "description": "Subsidy support for buying farm machinery and equipment, and for setting up custom hiring centres where farmers can rent machines. It is run through the states.",
+    "eligibilityCriteria": [
+      "Farmers who buy farm machinery or equipment, or use machines from a custom hiring centre",
+      "Support is a percentage subsidy on the machine cost; the percentage depends on the machine, the farmer category and the state",
+      "Each state publishes its own list of eligible machines and its own application process"
+    ],
+    "requiredDocuments": [
+      "Aadhaar card",
+      "Land ownership or cultivation records",
+      "Bank account details",
+      "Quotation or invoice from an authorised machinery dealer"
+    ],
+    "tags": [
+      "farm machinery",
+      "tractor",
+      "mechanisation",
+      "custom hiring",
+      "subsidy"
+    ],
+    "applicability": [
+      "purpose tractor rotavator harvester seed drill power tiller sprayer",
+      "farm machinery and equipment for tillage sowing and harvesting",
+      "custom hiring centre for machines",
+      "small marginal and medium holdings"
+    ],
+    "freshness": {
+      "sourceUrl": null,
+      "lastVerified": null,
+      "benefitAmount": {
+        "summary": "Subsidy on farm machinery; the percentage varies by machine, farmer category and state (not recorded in our notes)",
+        "figures": null,
+        "origin": "This app's own scheme notes; not yet checked against the official source."
+      },
+      "todo": [
+        "Add the official source URL (sourceUrl).",
+        "After checking this scheme against that source, record the date (lastVerified, YYYY-MM-DD).",
+        "Check the subsidy percentages and which machines are covered in the farmer's state.",
+        "Check whether the benefit is paid on purchase or after inspection, and the documents required."
+      ]
+    }
+  },
+  {
+    "id": "midh",
+    "name": "Mission for Integrated Development of Horticulture (MIDH)",
+    "category": "horticulture",
+    "description": "Scheme to grow the horticulture sector: fruits, vegetables, flowers, spices and plantation crops. Support covers planting material, orchards, protected cultivation such as polyhouses, post-harvest facilities and farmer groups.",
+    "eligibilityCriteria": [
+      "Farmers growing horticulture crops, or taking them up; farmer groups, FPOs and cooperatives can also apply",
+      "Support is a subsidy on the approved cost of an activity, with the rate set by activity",
+      "Eligibility details and the application route are decided by each state's horticulture department"
+    ],
+    "requiredDocuments": [
+      "Aadhaar card",
+      "Land ownership or lease records",
+      "Bank account details",
+      "Project estimate or quotation for the activity"
+    ],
+    "tags": [
+      "horticulture",
+      "orchard",
+      "polyhouse",
+      "fruit and vegetables",
+      "subsidy"
+    ],
+    "applicability": [
+      "purpose orchard fruit vegetable flower nursery polyhouse greenhouse",
+      "horticulture and plantation crops mango banana pomegranate spices",
+      "protected cultivation shade net polyhouse",
+      "small marginal and medium holdings"
+    ],
+    "freshness": {
+      "sourceUrl": null,
+      "lastVerified": null,
+      "benefitAmount": {
+        "summary": "Subsidy on horticulture activities such as orchards and protected cultivation; the rate depends on the activity (not recorded in our notes)",
+        "figures": null,
+        "origin": "This app's own scheme notes; not yet checked against the official source."
+      },
+      "todo": [
+        "Add the official source URL (sourceUrl).",
+        "After checking this scheme against that source, record the date (lastVerified, YYYY-MM-DD).",
+        "Check the list of activities and their subsidy rates.",
+        "Check any minimum land size or irrigation condition set by the state.",
+        "Check the application portal for the farmer's state."
+      ]
+    }
+  },
+  {
+    "id": "pkvy",
+    "name": "Paramparagat Krishi Vikas Yojana (PKVY)",
+    "category": "organic farming",
+    "description": "Scheme to promote organic farming through groups of farmers (clusters), with help for inputs, training and certification of organic produce.",
+    "eligibilityCriteria": [
+      "Farmers willing to take up organic farming, usually as part of a cluster of farmers",
+      "Certification of the produce is done through a participatory guarantee system",
+      "Support is given over several years, with the amount and the process set in the official guidelines"
+    ],
+    "requiredDocuments": [
+      "Aadhaar card",
+      "Land ownership or cultivation records",
+      "Bank account details",
+      "Consent to follow organic practices"
+    ],
+    "tags": [
+      "organic farming",
+      "cluster",
+      "certification",
+      "natural inputs",
+      "subsidy"
+    ],
+    "applicability": [
+      "purpose organic farming natural farming biofertiliser vermicompost",
+      "farmers forming a cluster to shift to organic",
+      "any crop grown without chemical fertiliser",
+      "small marginal and medium holdings"
+    ],
+    "freshness": {
+      "sourceUrl": null,
+      "lastVerified": null,
+      "benefitAmount": {
+        "summary": "Support over several years for farmers moving to organic farming in clusters (the amount is not recorded in our notes)",
+        "figures": null,
+        "origin": "This app's own scheme notes; not yet checked against the official source."
+      },
+      "todo": [
+        "Add the official source URL (sourceUrl).",
+        "After checking this scheme against that source, record the date (lastVerified, YYYY-MM-DD).",
+        "Check the support amount per hectare and for how many years; sources disagree.",
+        "Check the cluster size and certification rules.",
+        "Check who may apply and how the farmer joins a cluster."
+      ]
+    }
+  },
+  {
+    "id": "pmmsy",
+    "name": "Pradhan Mantri Matsya Sampada Yojana (PMMSY)",
+    "category": "fisheries",
+    "description": "Scheme to develop the fisheries sector: fish farming and ponds, fishing boats and equipment, hatcheries, cold storage and market facilities, with support for fishers, fish farmers and groups.",
+    "eligibilityCriteria": [
+      "Fishers, fish farmers, fish workers and vendors, and their groups, cooperatives and producer organisations",
+      "Support is usually a subsidy on the project cost, with higher rates for certain groups",
+      "Activities, rates and the application route are set in the official guidelines and by state fisheries departments"
+    ],
+    "requiredDocuments": [
+      "Aadhaar card",
+      "Identity and address proof",
+      "Pond or water body lease or ownership papers, where relevant",
+      "Project report and bank account details"
+    ],
+    "tags": [
+      "fisheries",
+      "fish farming",
+      "aquaculture",
+      "boats",
+      "subsidy"
+    ],
+    "applicability": [
+      "purpose fish farm fish pond aquaculture shrimp hatchery boat",
+      "fishing and fish culture activities",
+      "cold storage and market for fish",
+      "small farmers and fisher groups"
+    ],
+    "freshness": {
+      "sourceUrl": null,
+      "lastVerified": null,
+      "benefitAmount": {
+        "summary": "Subsidy on fisheries and fish-farming projects; the rate depends on the activity and the beneficiary (not recorded in our notes)",
+        "figures": null,
+        "origin": "This app's own scheme notes; not yet checked against the official source."
+      },
+      "todo": [
+        "Add the official source URL (sourceUrl).",
+        "After checking this scheme against that source, record the date (lastVerified, YYYY-MM-DD).",
+        "Check whether the scheme period was extended beyond 2024-25 and the current status.",
+        "Check the subsidy rates by activity and beneficiary group.",
+        "Check the documents and the application route in the farmer's state."
+      ]
+    }
+  },
+  {
+    "id": "enam",
+    "name": "National Agriculture Market (e-NAM)",
+    "category": "marketing",
+    "description": "Online trading platform that links regulated mandis across India, so a farmer can see prices and sell produce to buyers in more markets. A farmer registers through the local mandi.",
+    "eligibilityCriteria": [
+      "Farmers selling produce in a mandi that is connected to e-NAM",
+      "Registration is free and is approved by the local mandi (APMC)",
+      "It is a marketing platform, not a subsidy or a loan"
+    ],
+    "requiredDocuments": [
+      "Aadhaar card",
+      "Bank account details (passbook or cancelled cheque)",
+      "Mobile number and email address",
+      "Land records, if the mandi asks for them"
+    ],
+    "tags": [
+      "marketing",
+      "mandi",
+      "online trading",
+      "prices",
+      "sell produce"
+    ],
+    "applicability": [
+      "purpose selling crops online mandi price trading",
+      "any crop sold in a regulated market",
+      "farmers seeking a better price for produce",
+      "small marginal and medium holdings"
+    ],
+    "freshness": {
+      "sourceUrl": null,
+      "lastVerified": null,
+      "benefitAmount": {
+        "summary": "Free online registration to sell in connected mandis; no money is given to the farmer",
+        "figures": null,
+        "origin": "This app's own scheme notes; not yet checked against the official source."
+      },
+      "todo": [
+        "Add the official source URL (sourceUrl).",
+        "After checking this scheme against that source, record the date (lastVerified, YYYY-MM-DD).",
+        "Check the current registration steps and the documents the mandi asks for.",
+        "Check whether the farmer's nearest mandi is connected to e-NAM."
+      ]
+    }
+  },
+  {
+    "id": "rgm",
+    "name": "Rashtriya Gokul Mission (RGM)",
+    "category": "livestock",
+    "description": "Mission to develop and conserve indigenous cattle and buffalo breeds, improve breeding and raise milk productivity. Help includes breeding services, village-level breeding centres and awards for good dairy farmers.",
+    "eligibilityCriteria": [
+      "Farmers and dairy keepers who rear cattle or buffalo, and organisations working on cattle breeding",
+      "Most help reaches farmers through state livestock development agencies",
+      "Individual benefits depend on the component and on the state"
+    ],
+    "requiredDocuments": [
+      "Aadhaar card",
+      "Details of the animals kept",
+      "Bank account details"
+    ],
+    "tags": [
+      "cattle",
+      "dairy",
+      "breeding",
+      "indigenous breeds",
+      "milk"
+    ],
+    "applicability": [
+      "purpose dairy cattle buffalo milk breeding artificial insemination",
+      "farmers keeping milch animals",
+      "indigenous cow breeds",
+      "small farmers and dairy keepers"
+    ],
+    "freshness": {
+      "sourceUrl": null,
+      "lastVerified": null,
+      "benefitAmount": {
+        "summary": "Support for cattle breeding and dairy development, mostly through state agencies (the benefit is not recorded in our notes)",
+        "figures": null,
+        "origin": "This app's own scheme notes; not yet checked against the official source."
+      },
+      "todo": [
+        "Add the official source URL (sourceUrl).",
+        "After checking this scheme against that source, record the date (lastVerified, YYYY-MM-DD).",
+        "Check which components give direct benefits to individual farmers.",
+        "Check the application route through the state livestock development board."
+      ]
+    }
+  },
+  {
+    "id": "nlm",
+    "name": "National Livestock Mission (NLM)",
+    "category": "livestock",
+    "description": "Mission that supports livestock enterprises such as rural poultry, sheep and goat rearing, piggery, and feed and fodder development, with subsidy for setting up units.",
+    "eligibilityCriteria": [
+      "Individuals, farmer producer organisations, self-help groups and joint liability groups who set up or grow a livestock enterprise",
+      "Support is a subsidy on the capital cost of an approved unit, with conditions on unit size",
+      "Details and the application route are in the official guidelines and are run through the states"
+    ],
+    "requiredDocuments": [
+      "Aadhaar card",
+      "Project report for the unit",
+      "Land or lease papers for the unit site",
+      "Bank account details"
+    ],
+    "tags": [
+      "livestock",
+      "poultry",
+      "goat",
+      "sheep",
+      "piggery",
+      "fodder"
+    ],
+    "applicability": [
+      "purpose poultry goat sheep piggery fodder livestock unit",
+      "setting up a small animal rearing business",
+      "feed and fodder production",
+      "small farmers and groups"
+    ],
+    "freshness": {
+      "sourceUrl": null,
+      "lastVerified": null,
+      "benefitAmount": {
+        "summary": "Subsidy on setting up livestock units such as poultry, goat and sheep; the rate and unit sizes are not recorded in our notes",
+        "figures": null,
+        "origin": "This app's own scheme notes; not yet checked against the official source."
+      },
+      "todo": [
+        "Add the official source URL (sourceUrl).",
+        "After checking this scheme against that source, record the date (lastVerified, YYYY-MM-DD).",
+        "Check the subsidy rate and the minimum unit sizes for each component.",
+        "Check who may apply and the state application route."
+      ]
+    }
+  },
+  {
+    "id": "ahidf",
+    "name": "Animal Husbandry Infrastructure Development Fund (AHIDF)",
+    "category": "credit",
+    "description": "Loan-linked scheme with interest subvention for building infrastructure in the dairy and animal husbandry sector, such as milk and meat processing and value-addition units and animal feed manufacturing units.",
+    "eligibilityCriteria": [
+      "Entrepreneurs, private companies, MSMEs and farmer producer organisations setting up eligible projects",
+      "Loans come from banks and other lenders; the interest benefit applies to approved loans only",
+      "Who is eligible, in particular cooperatives, is set in the official guidelines and should be checked"
+    ],
+    "requiredDocuments": [
+      "Detailed project report",
+      "Entity registration documents",
+      "Land or lease documents for the site",
+      "Bank account and KYC documents"
+    ],
+    "tags": [
+      "dairy processing",
+      "animal feed",
+      "meat processing",
+      "interest subvention",
+      "credit"
+    ],
+    "applicability": [
+      "purpose dairy processing milk processing feed mill meat processing",
+      "larger investments by entrepreneurs and producer groups",
+      "value addition for milk products",
+      "medium to high value capital investment loan"
+    ],
+    "freshness": {
+      "sourceUrl": null,
+      "lastVerified": null,
+      "benefitAmount": {
+        "summary": "Interest subvention on loans for dairy, meat processing and feed plant projects (the rate and period are not recorded in our notes)",
+        "figures": null,
+        "origin": "This app's own scheme notes; not yet checked against the official source."
+      },
+      "todo": [
+        "Add the official source URL (sourceUrl).",
+        "After checking this scheme against that source, record the date (lastVerified, YYYY-MM-DD).",
+        "Check the interest subvention rate and for how many years it applies.",
+        "Check which types of applicant are eligible; sources disagree about cooperatives and FPOs.",
+        "Check the credit guarantee conditions and the list of eligible projects."
+      ]
+    }
+  },
+  {
+    "id": "pmfme",
+    "name": "PM Formalisation of Micro Food Processing Enterprises (PMFME)",
+    "category": "food processing",
+    "description": "Scheme for small food processing units, with a subsidy linked to a bank loan, training and support for branding. Farmer groups and self-help groups can also benefit.",
+    "eligibilityCriteria": [
+      "Existing micro food processing units, farmer producer organisations, self-help groups and cooperatives",
+      "The subsidy is linked to a bank loan and to the project cost",
+      "Details and limits are in the official guidelines; the scheme also promotes one product per district"
+    ],
+    "requiredDocuments": [
+      "Aadhaar card",
+      "Project report or business plan",
+      "Identity and address proof",
+      "Bank account details"
+    ],
+    "tags": [
+      "food processing",
+      "micro enterprise",
+      "credit linked subsidy",
+      "FPO",
+      "SHG"
+    ],
+    "applicability": [
+      "purpose food processing pickle flour mill dal mill oil mill spice jaggery bakery",
+      "micro units processing farm produce",
+      "self help groups and producer groups",
+      "small processing business"
+    ],
+    "freshness": {
+      "sourceUrl": null,
+      "lastVerified": null,
+      "benefitAmount": {
+        "summary": "Subsidy linked to a bank loan for micro food processing units (the share and the cap are not recorded in our notes)",
+        "figures": null,
+        "origin": "This app's own scheme notes; not yet checked against the official source."
+      },
+      "todo": [
+        "Add the official source URL (sourceUrl).",
+        "After checking this scheme against that source, record the date (lastVerified, YYYY-MM-DD).",
+        "Check the subsidy share and the per-unit cap.",
+        "Check which applicants qualify; sources differ on whether units must be unincorporated.",
+        "Check the application portal and the required documents."
+      ]
+    }
+  },
+  {
+    "id": "nbhm",
+    "name": "National Beekeeping and Honey Mission (NBHM)",
+    "category": "allied activities",
+    "description": "Mission to promote scientific beekeeping and honey production, with help for bee colonies and boxes, training, honey processing and marketing.",
+    "eligibilityCriteria": [
+      "Individual beekeepers and farmers, and groups such as FPOs, SHGs and cooperatives that keep bees",
+      "Support is given for equipment, training and processing, through the National Bee Board and the states",
+      "Details differ by state and are set in the official guidelines"
+    ],
+    "requiredDocuments": [
+      "Aadhaar card",
+      "Bank account details",
+      "Project report for larger units",
+      "Land documents, where the state asks for them"
+    ],
+    "tags": [
+      "beekeeping",
+      "honey",
+      "apiary",
+      "training",
+      "subsidy"
+    ],
+    "applicability": [
+      "purpose beekeeping honey apiary bee boxes bee colonies",
+      "farmers adding bees as an extra income",
+      "pollination support for crops",
+      "small farmers and groups"
+    ],
+    "freshness": {
+      "sourceUrl": null,
+      "lastVerified": null,
+      "benefitAmount": {
+        "summary": "Support for beekeeping equipment, training and honey processing (the amount is not recorded in our notes)",
+        "figures": null,
+        "origin": "This app's own scheme notes; not yet checked against the official source."
+      },
+      "todo": [
+        "Add the official source URL (sourceUrl).",
+        "After checking this scheme against that source, record the date (lastVerified, YYYY-MM-DD).",
+        "Check who can apply and the support amounts.",
+        "Check whether land documents are required in the farmer's state."
+      ]
+    }
+  },
+  {
+    "id": "pm-aasha",
+    "name": "Pradhan Mantri Annadata Aay Sanrakshan Abhiyan (PM-AASHA)",
+    "category": "price support",
+    "description": "Price-assurance scheme for farmers growing pulses, oilseeds and copra. When market prices fall below the minimum support price (MSP) at harvest, government agencies buy the produce at MSP. It also includes price stabilisation and price deficiency options.",
+    "eligibilityCriteria": [
+      "Farmers growing pulses, oilseeds or copra that the scheme covers",
+      "Farmers register with the state procurement agency before the procurement season",
+      "Only the crops and the share of production announced by the government are bought at MSP"
+    ],
+    "requiredDocuments": [
+      "Aadhaar card",
+      "Land records and sowing or crop details",
+      "Bank account details linked for payment",
+      "Registration with the state procurement portal"
+    ],
+    "tags": [
+      "MSP",
+      "price support",
+      "procurement",
+      "pulses",
+      "oilseeds"
+    ],
+    "applicability": [
+      "purpose selling pulses oilseeds copra at minimum support price",
+      "tur moong urad chana lentil groundnut soybean mustard sunflower",
+      "farmers seeking an assured price for produce",
+      "small marginal and medium holdings"
+    ],
+    "freshness": {
+      "sourceUrl": null,
+      "lastVerified": null,
+      "benefitAmount": {
+        "summary": "Government purchase at the minimum support price when market prices fall below it, for covered crops (prices are not recorded in our notes)",
+        "figures": null,
+        "origin": "This app's own scheme notes; not yet checked against the official source."
+      },
+      "todo": [
+        "Add the official source URL (sourceUrl).",
+        "After checking this scheme against that source, record the date (lastVerified, YYYY-MM-DD).",
+        "Check the list of covered crops and the current procurement limits.",
+        "Check the registration steps and dates in the farmer's state.",
+        "Check which PM-AASHA components are currently in force."
+      ]
+    }
+  }
+]
